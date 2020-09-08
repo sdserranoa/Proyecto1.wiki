@@ -9,7 +9,7 @@
             <li><a href="">designMatch-cron</a></li>
         </ul>
     </li>
-    <li><a href="">Arquitectura</a></li>
+    <li><a href="https://bit.ly/35j2e6Q">Arquitectura</a></li>
     <li><a href="">Pruebas</a></li>
     <li><a href="">Consideraciones</a></li>
 </ol>
