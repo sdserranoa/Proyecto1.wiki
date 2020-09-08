@@ -1,7 +1,7 @@
 <ul>
     <li>
        <h3>Diagrama Arquitectura de Hardware</h3>
-        <img src="">
+        <img src="https://user-images.githubusercontent.com/47216137/92537794-ab899b80-f202-11ea-8d31-47e250c1f27a.png">
     </li>
     <li>
        <h3>Diagrama Arquitectura de Componentes</h3>
