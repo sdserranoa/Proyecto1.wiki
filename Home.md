@@ -24,7 +24,15 @@
 <h1>Especificaciones</h1>
 
 <hr>
+
+<h1>Configuración de los proyectos</h1>
 <h2>DesignMatch-front</h2>
+
+<hr>
+<h2>DesignMatch-api</h2>
+
+<hr>
+<h2>DesignMatch-cron</h2>
 
 <h1>Repositorio de código</h1>
 <ul>
