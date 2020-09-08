@@ -20,6 +20,8 @@
     <li><a href="">Pruebas</a></li>
     <li><a href="">Consideraciones</a></li>
 </ul>
+<hr>
+
 
 <h1>Repositorio de código</h1>
 <ul>
