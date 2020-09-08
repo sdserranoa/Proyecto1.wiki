@@ -21,7 +21,10 @@
     <li><a href="">Consideraciones</a></li>
 </ul>
 <hr>
+<h1>Especificaciones</h1>
 
+<hr>
+<h2>DesignMatch-front</h2>
 
 <h1>Repositorio de código</h1>
 <ul>
