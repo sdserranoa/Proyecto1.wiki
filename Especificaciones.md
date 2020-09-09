@@ -1,1 +1,10 @@
-Especificaciones
+<h1>Especificaciones</h1>
+<ul>
+   <li>Ruby version 2.6.6</li>
+   <li>Rails version 5.0.7.2</li>
+   <li>Nodejs version 12.18.3</li>
+   <li>Yarn version 1.22.4</li>
+   <li>Bundler version 2.1.4</li>
+   <li>Webpacker version 4.3.0</li>
+   <li>Bootstrap version 4.5.2</li>
+</ul>
