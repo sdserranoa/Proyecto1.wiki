@@ -1,7 +1,7 @@
 <ul>
     <li>
        <h3>Diagrama Arquitectura de Hardware</h3>
-        <img src="https://user-images.githubusercontent.com/47216137/92537794-ab899b80-f202-11ea-8d31-47e250c1f27a.png">
+        <img src="https://user-images.githubusercontent.com/47216137/92668544-bb71b000-f2d4-11ea-81b6-bc9a729153c4.png">
         <p> En esta imagen se muestra el diagrama de despliegue de la aplicación. Está esta desplegada en una máquina Ubuntu que soporta el funcionamiento del API Gateway y la conexión de esta con la base de datos </p>
     </li>
     <li>
