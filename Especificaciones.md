@@ -7,4 +7,5 @@
    <li>Bundler version 2.1.4</li>
    <li>Webpacker version 4.3.0</li>
    <li>Bootstrap version 4.5.2</li>
+   <li>MySQL server version 8.0</li>
 </ul>
