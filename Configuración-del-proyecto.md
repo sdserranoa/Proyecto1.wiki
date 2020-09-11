@@ -17,3 +17,5 @@
 1. rails s -b 0.0.0.0 -p 8080
 
 <h3>Configuración del cron job</h3>
+
+1. npm install
