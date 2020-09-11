@@ -1,1 +1,1 @@
-Consideraciones
+Es necesario aumentar la cantidad de cores en el procesador y aumentar el tamaño de la memoria RAM, las pruebas se realizaron sobre una máquina virtual con 4GB de RAM, 712MB de caché y 1 CORE del procesador que trabaja a 2.60GHz. Lo que no permite atender varias solicitudes y provoca que el servicio se degrade. 
