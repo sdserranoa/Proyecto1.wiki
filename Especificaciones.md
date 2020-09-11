@@ -10,4 +10,6 @@
    <li>Webpacker version 4.3.0</li>
    <li>Bootstrap version 4.5.2</li>
    <li>MySQL server version 8.0</li>
+   <li>Nodemailer-smtp-transport 2.7.4</li>
+   <li>Nodemailer 6.4.11</li>
 </ul>
