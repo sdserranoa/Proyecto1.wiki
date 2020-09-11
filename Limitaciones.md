@@ -1,1 +1,2 @@
 * Debido a los conflictos entre el api y el front, tuvimos que realizar el rollback a la versión inicial del proyecto. Por este motivo se piensa separar el api y el front para la siguiente entrega, usando en el fornt React y en el back Ruby
+* El procedimiento de marcar imagen no sé ha realizado en su totalidad, tenemos la carca de agua con un texto por defecto pero no fue posible establecer el nombre del diseñador y fecha de creación
