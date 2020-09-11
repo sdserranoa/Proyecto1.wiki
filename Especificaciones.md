@@ -1,3 +1,5 @@
+<p>A continuación se listan las versiones de las tecnologías utilizadas para realizar el proyecto:</p>
+
 <h1>Especificaciones</h1>
 <ul>
    <li>Ruby version 2.6.6</li>
