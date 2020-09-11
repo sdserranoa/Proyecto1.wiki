@@ -12,7 +12,7 @@ Como una segunda prueba se utilizaron 1000 hilos de ejecucion con lo que se obtu
 
 <img src="https://github.com/sdserranoa/Proyecto1/blob/master/100%20dise%C3%B1os%20.PNG">
 
-
+Como se puede observar en las imagenes el servidor responde de manera positiva a todas las peticiones de la aplicacion Jmeter
 
 
 <h1>Consideraciones</h1>
