@@ -1,6 +1,7 @@
 ## Contenido
 
 <ol>
+    <li><a href="https://bit.ly/3hdQ1CQ">Inicio</a></li>
     <li><a href="https://bit.ly/2DFpG2M">Especificaciones</a></li>
     <li><a href="https://github.com/sdserranoa/Proyecto1/wiki/Configuraci%C3%B3n-del-proyecto">Configuración del proyecto</a></li>
     <li><a href="https://bit.ly/35j2e6Q">Arquitectura</a></li>
