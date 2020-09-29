@@ -14,7 +14,6 @@
     <li><a href="">Entrega 2</a>
         <ul>
             <li><a href="https://bit.ly/3cTthaV">Especificaciones</a></li>
-            <li><a href="https://bit.ly/36iVlms">Configuración del proyecto</a></li>
             <li><a href="https://bit.ly/30jhOfH">Arquitectura</a></li>
             <li><a href="https://bit.ly/2GpYZQw">Pruebas</a></li>
             <li><a href="https://bit.ly/3igiUyS">Limitaciones</a></li>
