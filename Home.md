@@ -11,11 +11,20 @@
 <h3>Repositorio de código: <a href="https://github.com/MISO-4426/Proyecto1-Grupo11">Ver repositorio</a></h3>
 <h3>Documentación API: <a href="https://documenter.getpostman.com/view/5536540/TVCmTRhH">Ver documentación</a></h3>
 
-<h1>Proyecto 1 - Arquitectura, consideraciones y conclusiones</h1>
+<h1>Entrega 1 - Arquitectura, consideraciones y conclusiones</h1>
 <ul>
     <li><a href="https://bit.ly/2DFpG2M">Especificaciones</a></li>
     <li><a href="https://bit.ly/3ipbeeF">Configuración de los proyectos</a></li>
     <li><a href="https://bit.ly/35j2e6Q">Arquitectura</a></li>
     <li><a href="https://bit.ly/339e1lJ">Pruebas</a></li>
     <li><a href="https://bit.ly/33g6LUZ">Limitaciones</a></li>
+</ul>
+
+<h1>Entrega 2 - Migración de una aplicación a un proveedor de nube pública</h1>
+<ul>
+    <li><a href="">Especificaciones</a></li>
+    <li><a href="">Configuración de los proyectos</a></li>
+    <li><a href="">Arquitectura</a></li>
+    <li><a href="">Pruebas</a></li>
+    <li><a href="">Limitaciones</a></li>
 </ul>
