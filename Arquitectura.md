@@ -17,4 +17,6 @@
     </li>
 </ul>
 
-# Entrga #2
+# Entrega #2
+
+* Alquitectura para la aplicacion desplegada en una instancia
