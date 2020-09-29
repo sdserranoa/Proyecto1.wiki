@@ -13,7 +13,7 @@
    <li>Nodemailer-smtp-transport 2.7.4</li>
    <li>Nodemailer 6.4.11</li>
 </ul>
-<h1>Especificaciones Engtrega#2</h2>
+<h1>Especificaciones Engtrega#2</h1>
 <ul>
    <li>RDS</li>
    <li>SDS</li>
