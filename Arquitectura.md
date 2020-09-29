@@ -1,3 +1,5 @@
+# Entrega #1
+
 <ul>
     <li>
        <h3>Diagrama Arquitectura de Hardware</h3>
@@ -14,3 +16,5 @@
         <img src="https://github.com/sdserranoa/Proyecto1/blob/master/Diagram%20ER.PNG">
     </li>
 </ul>
+
+# Entrga #2
