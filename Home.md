@@ -22,9 +22,9 @@
 
 <h1>Entrega 2 - Migración de una aplicación a un proveedor de nube pública</h1>
 <ul>
-    <li><a href="">Especificaciones</a></li>
-    <li><a href="">Configuración de los proyectos</a></li>
-    <li><a href="">Arquitectura</a></li>
-    <li><a href="">Pruebas</a></li>
-    <li><a href="">Limitaciones</a></li>
+    <li><a href="https://bit.ly/3cTthaV">Especificaciones</a></li>
+    <li><a href="https://bit.ly/36iVlms">Configuración del proyecto</a></li>    
+    <li><a href="https://bit.ly/30jhOfH">Arquitectura</a></li>
+    <li><a href="https://bit.ly/2GpYZQw">Pruebas</a></li>
+    <li><a href="https://bit.ly/3igiUyS">Limitaciones</a></li>
 </ul>
