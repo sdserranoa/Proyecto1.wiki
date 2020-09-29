@@ -27,12 +27,14 @@
    <li>Webpacker version  4.3.0</li>
    <li>Bootstrap version 4.5.2</li>
    <li>MySQL client version  8.0.21</li>
+   <li>NFS Client</li>
 </ul>
 
 <h3>Worker</h3>
 <ul>
    <li>ImageMagick version  6.9.10-23 Q16</li>
    <li>MySQL client version 8.0.21</li>
+   <li>NFS Client</li>
 </ul>
 
 <h3>File Server</h3>
