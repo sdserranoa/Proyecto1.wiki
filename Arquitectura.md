@@ -20,4 +20,4 @@
 # Entrega #2
 
 * Alquitectura para la aplicacion desplegada en una instancia
-* * hola
+ * hola
