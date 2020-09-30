@@ -7,6 +7,8 @@
     <li><b>Memoria RAM:</b> 1 GB</li>
 </ul>
 
+![Diagrama de despliegue2](https://user-images.githubusercontent.com/47216137/94639286-8f2ccc00-02a1-11eb-839f-d7316998524f.png)
+
 <h1>Modelo de Despliegue B</h1>
 <p>Este modelo tiene como objetivo realizar el despliegue del Web Server, Worker, y File Server en tres instancias/máquinas virtuales diferentes. Todas las instancias tienen las siguientes características:</p>
 <ul>
