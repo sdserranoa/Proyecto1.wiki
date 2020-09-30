@@ -95,13 +95,23 @@ En esta sección comparamos los resultados obtenidos entre los dos modelos al re
     <th>No. Peticiones correctas</th>
   </tr>
   <tr>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
+    <th>10</th>
+    <th>253</th>
+    <th>212</th>
+    <th>1232</th>
+    <th>0</th>
+    <th>2389</th>
+    <th>0</th>
+    <th>2389</th>
+  </tr>
+  <tr>
+    <th>20</th>
+    <th>292</th>
+    <th>214</th>
+    <th>1816</th>
+    <th>0</th>
+    <th>4140</th>
+    <th>0</th>
+    <th>2389</th>
   </tr>
 </table>
