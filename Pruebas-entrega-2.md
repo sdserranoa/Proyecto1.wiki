@@ -2,6 +2,11 @@
 <ul>
     <li><h3>Visitas por minuto a la página principal de la empresa</h3>
       <div>
+        <h4>Tiempo de respuesta vs porcentaje de error</h4>
+        <p align="justify"></p>
+        <div align="center">
+            <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/MicrosoftTeams-image.png">
+        </div>
         <p align="justify">Se realizaron las pruebas de estrés sobre la página principal de la empresa, en donde se crearon 120 solicitudes concurrentes, durante un minuto; para un total de 5.464 peticiones que se soportaron exitosamente por el servidor como se evidencia en el siguiente gráfico. El porcentaje de falla para 120 hilos en un minuto (5.464 peticiones) es de 0%; por otra parte, para 125 hilos en un minuto (5.573 peticiones) fue de 1.49%</p>
         <div align="center">
             <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/Comportamiento%20Peticiones%20120.PNG">
