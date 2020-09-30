@@ -1,4 +1,107 @@
 En esta sección comparamos los resultados obtenidos entre los dos modelos al realizar las pruebas de carga
 <h1>Pruebas de estrés sobre el Modelo de Despliegue A</h1>
-
+<table >
+  <tr>
+    <th>No. Hilos</th>
+    <th>Tiempo de respuesta (ms)</th>
+    <th>Min</th>
+    <th>Max</th>
+    <th>% Error</th>
+    <th>No. Peticiones</th>
+    <th>No. Peticiones error</th>
+    <th>No. Peticiones correctas</th>
+  </tr>
+  <tr>
+    <th>10</th>
+    <th>283</th>
+    <th>211</th>
+    <th>1899</th>
+    <th>0</th>
+    <th>2137</th>
+    <th>0</th>
+    <th>2137</th>
+  </tr>
+  <tr>
+    <th>20</th>
+    <th>348</th>
+    <th>213</th>
+    <th>2188</th>
+    <th>0</th>
+    <th>3485</th>
+    <th>0</th>
+    <th>3485</th>
+  </tr>
+  <tr>
+    <th>50</th>
+    <th>562</th>
+    <th>231</th>
+    <th>2604</th>
+    <th>0</th>
+    <th>5394</th>
+    <th>0</th>
+    <th>5394</th>
+  </tr>
+  <tr>
+    <th>80</th>
+    <th>892</th>
+    <th>272</th>
+    <th>2598</th>
+    <th>0</th>
+    <th>5469</th>
+    <th>0</th>
+    <th>5469</th>
+  </tr>
+  <tr>
+    <th>100</th>
+    <th>1126</th>
+    <th>276</th>
+    <th>3366</th>
+    <th>0</th>
+    <th>5426</th>
+    <th>0</th>
+    <th>5426</th>
+  </tr>
+  <tr>
+    <th>120</th>
+    <th>1349</th>
+    <th>202</th>
+    <th>3504</th>
+    <th>0.0006</th>
+    <th>5438</th>
+    <th>3.2628</th>
+    <th>5434.7372</th>
+  </tr>
+  <tr>
+    <th>125</th>
+    <th>1373</th>
+    <th>195</th>
+    <th>3473</th>
+    <th>0.0133</th>
+    <th>5568</th>
+    <th>74.0544</th>
+    <th>5493.9456</th>
+  </tr>
+</table>
 <h1>Pruebas de estrés sobre el Modelo de Despliegue B</h1>
+<table >
+  <tr>
+    <th>No. Hilos</th>
+    <th>Tiempo de respuesta (ms)</th>
+    <th>Min</th>
+    <th>Max</th>
+    <th>% Error</th>
+    <th>No. Peticiones</th>
+    <th>No. Peticiones error</th>
+    <th>No. Peticiones correctas</th>
+  </tr>
+  <tr>
+    <th></th>
+    <th></th>
+    <th></th>
+    <th></th>
+    <th></th>
+    <th></th>
+    <th></th>
+    <th></th>
+  </tr>
+</table>
