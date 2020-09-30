@@ -21,6 +21,11 @@
         <div align="center">
             <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/Uso%20Procesamiento.PNG">
         </div>
+        <h4>Tiempo de respuesta vs porcentaje de error</h4>
+        <p align="justify"></p>
+        <div align="center">
+            <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/MicrosoftTeams-image.png">
+        </div>
     </li>  
     <li><h3>Imágenes procesadas por minuto</h3>        
     </li>  
