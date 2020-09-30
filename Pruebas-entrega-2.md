@@ -118,10 +118,40 @@ En esta sección comparamos los resultados obtenidos entre los dos modelos al re
     <th>50</th>
     <th>407</th>
     <th>216</th>
-    <th>1816</th>
+    <th>1592</th>
     <th>0</th>
-    <th>4140</th>
+    <th>7454</th>
     <th>0</th>
-    <th>2389</th>
+    <th>7454</th>
+  </tr>
+  <tr>
+    <th>80</th>
+    <th>647</th>
+    <th>254</th>
+    <th>2412</th>
+    <th>0</th>
+    <th>7509</th>
+    <th>0</th>
+    <th>7509</th>
+  </tr>
+  <tr>
+    <th>100</th>
+    <th>822</th>
+    <th>260</th>
+    <th>4087</th>
+    <th>0</th>
+    <th>7411</th>
+    <th>0</th>
+    <th>7411</th>
+  </tr>
+  <tr>
+    <th>120</th>
+    <th>997</th>
+    <th>205</th>
+    <th>3098</th>
+    <th>0</th>
+    <th>7411</th>
+    <th>0</th>
+    <th>7411</th>
   </tr>
 </table>
