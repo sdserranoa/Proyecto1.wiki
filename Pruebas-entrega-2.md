@@ -66,7 +66,7 @@ En esta sección comparamos los resultados obtenidos entre los dos modelos al re
     <th>1349</th>
     <th>202</th>
     <th>3504</th>
-    <th>0.0006</th>
+    <th>0.06</th>
     <th>5438</th>
     <th>3.2628</th>
     <th>5434.7372</th>
@@ -76,7 +76,7 @@ En esta sección comparamos los resultados obtenidos entre los dos modelos al re
     <th>1373</th>
     <th>195</th>
     <th>3473</th>
-    <th>0.0133</th>
+    <th>1.33</th>
     <th>5568</th>
     <th>74.0544</th>
     <th>5493.9456</th>
@@ -108,6 +108,16 @@ En esta sección comparamos los resultados obtenidos entre los dos modelos al re
     <th>20</th>
     <th>292</th>
     <th>214</th>
+    <th>1816</th>
+    <th>0</th>
+    <th>4140</th>
+    <th>0</th>
+    <th>2389</th>
+  </tr>
+  <tr>
+    <th>50</th>
+    <th>407</th>
+    <th>216</th>
     <th>1816</th>
     <th>0</th>
     <th>4140</th>
