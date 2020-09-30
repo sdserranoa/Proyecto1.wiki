@@ -15,3 +15,5 @@
     <li><b>Almacenamiento:</b> 8 GB</li>
     <li><b>Memoria RAM:</b> 1 GB</li>
 </ul>
+![Diegrama de despligue2 multi](https://user-images.githubusercontent.com/47216137/94638745-4a546580-02a0-11eb-9977-0a17646d8acd.png)
+
