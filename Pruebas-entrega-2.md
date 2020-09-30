@@ -16,6 +16,11 @@
             <img width=40% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/Tiempo%20de%20respuesta%20120.png">
             <img width=40% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/Tiempo%20de%20respuesta%20125.png">
         </div>
+        <h4>Uso de CPU</h4>
+        <p align="justify">A medida en que se realizaban las pruebas con los hilos encontramos que el uso de la CPU aumentaba exponencialmente. A continuación la gráfica que muestra el comportamiento del consumo de la CPU: </p>
+        <div align="center">
+            <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/Uso%20Procesamiento.PNG">
+        </div>
     </li>  
     <li><h3>Imágenes procesadas por minuto</h3>        
     </li>  
