@@ -3,6 +3,7 @@
     <li><h3>Visitas por minuto a la página principal de la empresa</h3>
       <div>
         <h4>Tiempo de respuesta vs porcentaje de error</h4>
+        <p>Para medir la cantidad de usuarios concurrentes que la aplicacion puede soportar se realizaron pruabas de estrés con la herramienta Jmeter. En este caso especifico se realizaron pruebas con varios valores de hilos que representan la cantidad de usuarios concurrentes accediendo a la pagina principal de una empresa. Para cada uno de los valores escogidos (10, 20, 50, 80, 100, 120, 125) se midió el tiempo promedio de respuesta y el porcentaje de error que se daba en la totalidad de las peticiones. El resultado de esta pruba fue el siguiente:</p>
         <p align="justify"></p>
         <div align="center">
             <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/MicrosoftTeams-image.png">
