@@ -2,7 +2,7 @@
 <ul>
     <li><h3>Visitas por minuto a la página principal de la empresa</h3>
       <div>
-        <p>Se realizaron las pruebas de estrés sobre la página principal de la empresa, en donde se crearon 120 solicitudes concurrentes, durante un minuto; para un total de 5.464 peticiones que se soportaron exitosamente por el servidor como se evidencia en el siguiente gráfico:</p>
+        <p align="justify">Se realizaron las pruebas de estrés sobre la página principal de la empresa, en donde se crearon 120 solicitudes concurrentes, durante un minuto; para un total de 5.464 peticiones que se soportaron exitosamente por el servidor como se evidencia en el siguiente gráfico. El porcentaje de falla para 120 hilos en un minuto (5.464 peticiones) es de 0%; por otra parte, para 125 hilos en un minuto (5.573 peticiones) fue de 1.49%</p>
         <div align="center">
             <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/Comportamiento%20Peticiones%20120.PNG">
         </div>
@@ -11,7 +11,7 @@
             <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/Comportamiento%20Peticiones.PNG">
         </div>
       </div>
-        <p>El porcentaje de falla para 120 hilos en un minuto (5.464 peticiones) es de 0%; por otra parte, para 125 hilos en un minuto (5.573 peticiones) fue de 1.49%</p>
+        <p>En los gráficos de tiempo de respuesta, vemos un comportamiento más estable para las peticiones de 120 hilos (gráfico de la izquierda), en cambio para el gráfico de 125 hilos (gráfico de la derecha) se tiene mayor latencia en la respuesta para las peticiones.</p>
         <div align="center">
             <img width=40% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/Tiempo%20de%20respuesta%20120.png">
             <img width=40% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/Tiempo%20de%20respuesta%20125.png">
