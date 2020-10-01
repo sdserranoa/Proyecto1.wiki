@@ -18,7 +18,7 @@
             <li><a href="https://bit.ly/2GpYZQw">Pruebas</a>
                 <ul>
                     <li><a href="https://bit.ly/33gb9EK">Pruebas de estrés sobre el Modelo de Despliegue A</a></li>
-                    <li><a href="https://bit.ly/33gb9EK">Pruebas de estrés sobre el Modelo de Despliegue B</a></li>
+                    <li><a href="https://bit.ly/34efBD7">Pruebas de estrés sobre el Modelo de Despliegue B</a></li>
                 </ul>
             </li>
             <li><a href="https://bit.ly/3igiUyS">Limitaciones</a></li>
