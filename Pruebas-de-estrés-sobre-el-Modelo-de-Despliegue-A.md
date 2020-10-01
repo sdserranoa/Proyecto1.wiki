@@ -27,7 +27,7 @@
         </div>
     </li>  
     <li><h3>Imágenes procesadas por minuto</h3>  
-        <p align="justify">Para medir la cantidad de usuarios realizando la subida de una imagen que la aplicación puede soportar se realizaron pruebas de estrés con la herramienta Jmeter. En este caso especifico se realizaron pruebas con varios valores de hilos que representan la cantidad de usuarios realizando la operacion de carga de la imagen. Para cada uno de los valores escogidos (60, 120, 300, 600, 750, 900, 1000, 1020, 1100) se midió el tiempo promedio de respuesta y el porcentaje de error que se daba en la totalidad de las peticiones. El resultado de esta prueba fue el siguiente:</p>  
+        <p align="justify">Para medir la cantidad de usuarios realizando la subida de una imagen que la aplicación puede soportar se realizaron pruebas de estrés con la herramienta Jmeter. En este caso especifico se realizaron pruebas con varios valores de hilos que representan la cantidad de usuarios realizando la operacion de carga de la imagen. Para cada uno de los valores escogidos (60, 120, 300, 600, 800, 900, 920, 950, 1000, 1050) se midió el tiempo promedio de respuesta y el porcentaje de error que se daba en la totalidad de las peticiones. El resultado de esta prueba fue el siguiente:</p>  
         <div align="center">
             <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/AP2.jpg">
         </div>
