@@ -39,10 +39,9 @@
         <div align="center">
             <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/Test2/5.jpeg">
         </div>
-<p>En los gráficos de tiempo de respuesta, vemos un comportamiento más estable para las peticiones de 1000 hilos (gráfico de la izquierda), en cambio para el gráfico de 1050 hilos (gráfico de la derecha) se tiene mayor latencia en la respuesta para las peticiones.</p>
+<p>Para el gráfico de 1050 hilos se tiene mayor latencia en la respuesta para las peticiones.</p>
         <div align="center">
-            <img width=40% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/Test2/6.jpeg">
-            <img width=40% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/Test2/3.jpeg">
+            <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/Test2/3.jpeg">
         </div>
         <h4>Uso de CPU de la base de datos</h4>
         <p align="justify">A medida en que se realizaban las pruebas con los hilos encontramos que el uso de la CPU de la base de datos aumenta de manera constante. A continuación la gráfica que muestra el comportamiento del consumo de la CPU: </p>
