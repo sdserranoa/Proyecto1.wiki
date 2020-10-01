@@ -222,64 +222,94 @@ En esta sección comparamos los resultados obtenidos entre los dos modelos al re
     <th>No. Peticiones correctas</th>
   </tr>
   <tr>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
+    <th>60</th>
+    <th>600</th>
+    <th>581</th>
+    <th>636</th>
+    <th>0</th>
+    <th>60</th>
+    <th>0</th>
+    <th>60</th>
   </tr>
   <tr>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
+    <th>120</th>
+    <th>599</th>
+    <th>578</th>
+    <th>720</th>
+    <th>0</th>
+    <th>120</th>
+    <th>0</th>
+    <th>120</th>
   </tr>
   <tr>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
+    <th>300</th>
+    <th>611</th>
+    <th>573</th>
+    <th>1187</th>
+    <th>0</th>
+    <th>300</th>
+    <th>0</th>
+    <th>300</th>
   </tr>
   <tr>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
+    <th>600</th>
+    <th>635</th>
+    <th>577</th>
+    <th>1963</th>
+    <th>0</th>
+    <th>600</th>
+    <th>0</th>
+    <th>600</th>
   </tr>
   <tr>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
+    <th>900</th>
+    <th>1367</th>
+    <th>612</th>
+    <th>6108</th>
+    <th>0</th>
+    <th>900</th>
+    <th>0</th>
+    <th>900</th>
   </tr>
   <tr>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
+    <th>920</th>
+    <th>885</th>
+    <th>610</th>
+    <th>2682</th>
+    <th>0</th>
+    <th>920</th>
+    <th>0</th>
+    <th>920</th>
+  </tr>
+  <tr>
+    <th>950</th>
+    <th>1642</th>
+    <th>660</th>
+    <th>3659</th>
+    <th>0</th>
+    <th>950</th>
+    <th>0</th>
+    <th>950</th>
+  </tr>
+  <tr>
+    <th>1000</th>
+    <th>3339</th>
+    <th>1565</th>
+    <th>5270</th>
+    <th>0</th>
+    <th>1000</th>
+    <th>0</th>
+    <th>1000</th>
+  </tr>
+  <tr>
+    <th>1050</th>
+    <th>4351</th>
+    <th>641</th>
+    <th>8925</th>
+    <th>1.24</th>
+    <th>1050</th>
+    <th>13.02</th>
+    <th>1036.98</th>
   </tr>
 </table>
 
