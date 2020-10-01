@@ -1,1 +1,3 @@
-Limitaciones entrega 2
+* Es necesario implementar el auto escalamiento para permitir que en alto consumo de recursos se pueda solventar con instancias que soporten la carga de peticiones
+* Los escasos recursos de máquina para el despliegue del proyecto, impidieron sacar el máximo provecho a AWS en sus instancias
+* Debido a los bajos conocimientos en la implementación del servicio SES, se presentaron demoras en la configuración
