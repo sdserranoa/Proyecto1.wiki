@@ -27,6 +27,9 @@
             <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/Uso%20Procesamiento.PNG">
         </div>
     </li>  
-    <li><h3>Imágenes procesadas por minuto</h3>        
+    <li><h3>Imágenes procesadas por minuto</h3>    
+        <div align="center">
+            <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/AP2.jpg">
+        </div>
     </li>  
 </ul>
