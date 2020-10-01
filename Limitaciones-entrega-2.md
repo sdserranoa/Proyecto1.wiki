@@ -1,3 +1,4 @@
 * Es necesario implementar el auto escalamiento para permitir que en alto consumo de recursos se pueda solventar con instancias que soporten la carga de peticiones
 * Los escasos recursos de máquina para el despliegue del proyecto, impidieron sacar el máximo provecho a AWS en sus instancias
 * Debido a los bajos conocimientos en la implementación del servicio SES, se presentaron demoras en la configuración
+* Los timepos de de respuesta del servidor se ven directamente afectos por el lenguaje en el que el servidor se encuentra programado, por lo que en este caso existeste una limitacion dada por ruby para responder las peticiones.
