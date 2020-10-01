@@ -5,7 +5,7 @@
         <p>Para medir la cantidad de usuarios concurrentes que la aplicacion puede soportar se realizaron pruebas de estrés con la herramienta Jmeter. En este caso especifico se realizaron pruebas con varios valores de hilos que representan la cantidad de usuarios concurrentes accediendo a la pagina principal de una empresa. Para cada uno de los valores escogidos (10, 20, 50, 80, 100, 120, 125) se midió el tiempo promedio de respuesta y el porcentaje de error que se daba en la totalidad de las peticiones. El resultado de esta prueba fue el siguiente:</p>
         <p align="justify"></p>
         <div align="center">
-            <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/MicrosoftTeams-image.png">
+            <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20A/AP1.jpg">
         </div>
         <p align="justify">Se realizaron las pruebas de estrés sobre la página principal de la empresa, en donde se crearon 120 solicitudes concurrentes, durante un minuto; para un total de 5.464 peticiones que se soportaron exitosamente por el servidor como se evidencia en el siguiente gráfico. El porcentaje de falla para 120 hilos en un minuto (5.464 peticiones) es de 0%; por otra parte, para 125 hilos en un minuto (5.573 peticiones) fue de 1.49%</p>
         <div align="center">
