@@ -151,60 +151,60 @@ En esta sección comparamos los resultados obtenidos entre los dos modelos al re
     <th>997</th>
     <th>205</th>
     <th>3098</th>
-    <th>0</th>
-    <th>7411</th>
-    <th>0</th>
-    <th>7411</th>
+    <th>0.2</th>
+    <th>7353</th>
+    <th>14.706</th>
+    <th>7338.294</th>
   </tr>
   <tr>
     <th>125</th>
-    <th>997</th>
-    <th>205</th>
-    <th>3098</th>
-    <th>0</th>
-    <th>7411</th>
-    <th>0</th>
-    <th>7411</th>
+    <th>1027</th>
+    <th>206</th>
+    <th>3262</th>
+    <th>0.19</th>
+    <th>7436</th>
+    <th>14.1284</th>
+    <th>7421.8716</th>
   </tr>
   <tr>
     <th>130</th>
-    <th>997</th>
-    <th>205</th>
-    <th>3098</th>
-    <th>0</th>
-    <th>7411</th>
-    <th>0</th>
-    <th>7411</th>
+    <th>1043</th>
+    <th>203</th>
+    <th>3261</th>
+    <th>0.34</th>
+    <th>7601</th>
+    <th>25.8434</th>
+    <th>7575.1566</th>
   </tr>
   <tr>
     <th>133</th>
-    <th>997</th>
-    <th>205</th>
-    <th>3098</th>
-    <th>0</th>
-    <th>7411</th>
-    <th>0</th>
-    <th>7411</th>
+    <th>1049</th>
+    <th>198</th>
+    <th>3282</th>
+    <th>3.31</th>
+    <th>7740</th>
+    <th>256.194</th>
+    <th>7483.806</th>
   </tr>
   <tr>
     <th>135</th>
-    <th>997</th>
-    <th>205</th>
-    <th>3098</th>
-    <th>0</th>
-    <th>7411</th>
-    <th>0</th>
-    <th>7411</th>
+    <th>1031</th>
+    <th>199</th>
+    <th>3297</th>
+    <th>6.12</th>
+    <th>7984</th>
+    <th>488.6208</th>
+    <th>7495.3792</th>
   </tr>
   <tr>
     <th>140</th>
-    <th>997</th>
-    <th>205</th>
-    <th>3098</th>
-    <th>0</th>
-    <th>7411</th>
-    <th>0</th>
-    <th>7411</th>
+    <th>975</th>
+    <th>198</th>
+    <th>3376</th>
+    <th>16.84</th>
+    <th>8776</th>
+    <th>1477.8784</th>
+    <th>7298.1216</th>
   </tr>
 </table>
 
