@@ -31,5 +31,24 @@
         <div align="center">
             <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20B/BP2.jpg">
         </div>
+<p align="justify">Se realizaron las pruebas de estrés sobre la página principal de la empresa, en donde se crearon 1000 solicitudes concurrentes, durante un minuto; para un total de 1000 peticiones que se soportaron exitosamente por el servidor como se evidencia en el siguiente gráfico. El porcentaje de falla para 1000 hilos en un minuto (1000 peticiones) es de 0%; por otra parte, para 1020 hilos en un minuto (1020 peticiones) fue de 13.02%</p>
+        <div align="center">
+            <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20B/Test2/1.jpeg">
+        </div>
+        <p>Así mismo, se crearon 1020 solicitudes concurrentes, durante un minuto; para un total de 1020 peticiones. Algunos peticiones generaron time out como se evidencia en el siguiente gráfico:</p>
+        <div align="center">
+            <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20B/Test2/2.jpg">
+        </div>
+        <p>En los gráficos de tiempo de respuesta, vemos un comportamiento más estable para las peticiones de 1000 hilos (gráfico de la izquierda), en cambio para el gráfico de 1020 hilos (gráfico de la derecha) se tiene mayor latencia en la respuesta para las peticiones.</p>
+        <div align="center">
+            <img width=40% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20B/Test2/3.jpg">
+            <img width=40% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20B/Test2/4.jpeg">
+        </div>
+        <h4>Uso de CPU</h4>
+        <p align="justify">En las siguientes gráficas se muestra el comportamiento de la CPU para el worker (imagen izquierda) y el webserver (imagen derecha): </p>
+        <div align="center">
+            <img width=40% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20B/Test2/5.jpeg">
+            <img width=40% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%202/Pruebas%20Modelo%20B/Test2/6.jpeg">
+        </div>
     </li>  
 </ul>
