@@ -154,4 +154,54 @@ En esta sección comparamos los resultados obtenidos entre los dos modelos al re
     <th>0</th>
     <th>7411</th>
   </tr>
+  <tr>
+    <th>125</th>
+    <th>997</th>
+    <th>205</th>
+    <th>3098</th>
+    <th>0</th>
+    <th>7411</th>
+    <th>0</th>
+    <th>7411</th>
+  </tr>
+  <tr>
+    <th>130</th>
+    <th>997</th>
+    <th>205</th>
+    <th>3098</th>
+    <th>0</th>
+    <th>7411</th>
+    <th>0</th>
+    <th>7411</th>
+  </tr>
+  <tr>
+    <th>133</th>
+    <th>997</th>
+    <th>205</th>
+    <th>3098</th>
+    <th>0</th>
+    <th>7411</th>
+    <th>0</th>
+    <th>7411</th>
+  </tr>
+  <tr>
+    <th>135</th>
+    <th>997</th>
+    <th>205</th>
+    <th>3098</th>
+    <th>0</th>
+    <th>7411</th>
+    <th>0</th>
+    <th>7411</th>
+  </tr>
+  <tr>
+    <th>140</th>
+    <th>997</th>
+    <th>205</th>
+    <th>3098</th>
+    <th>0</th>
+    <th>7411</th>
+    <th>0</th>
+    <th>7411</th>
+  </tr>
 </table>
