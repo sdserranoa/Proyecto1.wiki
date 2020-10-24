@@ -32,3 +32,21 @@
     </li>
     <li><a href="https://bit.ly/3igiUyS">Limitaciones</a></li>
 </ul>
+
+<h1>Entrega 3 - Diseño e implementación de una aplicación web escalable</h1>
+<ul>
+    <li><a href="https://bit.ly/2HxojVI">Especificaciones</a></li>
+    <li>Modelo C
+        <ul>
+            <li><a href="https://bit.ly/31Av0x8">Arquitectura</a></li>
+            <li><a href="https://bit.ly/3miISEo">Pruebas de estrés sobre el Modelo de Despliegue C</a></li>
+        </ul>
+    </li>
+    <li>Modelo D
+        <ul>
+            <li><a href="https://bit.ly/3miHn8Y">Arquitectura</a></li>
+            <li><a href="https://bit.ly/2TpeGuw">Pruebas de estrés sobre el Modelo de Despliegue D</a></li>
+        </ul>
+    </li>
+    <li><a href="https://bit.ly/3mi28Sl">Limitaciones</a></li>
+</ul>
