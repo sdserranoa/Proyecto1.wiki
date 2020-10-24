@@ -24,4 +24,22 @@
             <li><a href="https://bit.ly/3igiUyS">Limitaciones</a></li>
         </ul>
     </li>
+    <li><a href="">Entrega 3</a>
+        <ul>
+            <li><a href="">Especificaciones</a></li>
+            <li><a href="">Modelo C</a>
+                <ul>
+                    <li><a href="">Arquitectura</a></li>
+                    <li><a href="">Pruebas de estrés sobre el Modelo de Despliegue C</a></li>
+                </ul>
+            </li>
+            <li><a href="">Modelo D</a>
+                <ul>
+                    <li><a href="">Arquitectura</a></li>
+                    <li><a href="">Pruebas de estrés sobre el Modelo de Despliegue D</a></li>
+                </ul>
+            </li>
+            <li><a href="">Limitaciones</a></li>
+        </ul>
+    </li>
 </ol>
