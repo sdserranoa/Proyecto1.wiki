@@ -26,7 +26,7 @@
     </li>
     <li><a href="">Entrega 3</a>
         <ul>
-            <li><a href="">Especificaciones</a></li>
+            <li><a href="https://bit.ly/2HxojVI">Especificaciones</a></li>
             <li><a href="">Modelo C</a>
                 <ul>
                     <li><a href="">Arquitectura</a></li>
