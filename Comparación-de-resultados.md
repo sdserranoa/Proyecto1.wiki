@@ -1,7 +1,7 @@
 En esta sección comparamos los resultados obtenidos entre los dos modelos al realizar las pruebas de carga con cada uno de los casos de prueba
 
 <h1>Caso de Prueba: Visitas por minuto a la página principal de la empresa</h1>
-<h3>Pruebas de estrés sobre el Modelo de Despliegue A</h3>
+<h3>Pruebas de estrés sobre el Modelo de Despliegue C</h3>
 <table >
   <tr>
     <th>No. Hilos</th>
@@ -74,7 +74,7 @@ En esta sección comparamos los resultados obtenidos entre los dos modelos al re
     <th></th>
   </tr>
 </table>
-<h3>Pruebas de estrés sobre el Modelo de Despliegue B</h3>
+<h3>Pruebas de estrés sobre el Modelo de Despliegue D</h3>
 <table >
   <tr>
     <th>No. Hilos</th>
@@ -149,7 +149,7 @@ En esta sección comparamos los resultados obtenidos entre los dos modelos al re
 </table>
 
 <h1>Caso de Prueba: Imágenes procesadas por minuto</h1>
-<h3>Pruebas de estrés sobre el Modelo de Despliegue A</h3>
+<h3>Pruebas de estrés sobre el Modelo de Despliegue C</h3>
 <table >
   <tr>
     <th>No. Hilos</th>
@@ -223,7 +223,7 @@ En esta sección comparamos los resultados obtenidos entre los dos modelos al re
   </tr>
 </table>
 
-<h3>Pruebas de estrés sobre el Modelo de Despliegue B</h3>
+<h3>Pruebas de estrés sobre el Modelo de Despliegue D</h3>
 <table >
   <tr>
     <th>No. Hilos</th>
