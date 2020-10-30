@@ -44,7 +44,7 @@
 <h3>Worker</h3>
 <ul>
    <li>ImageMagick version  6.9.10-23 Q16</li>
-   <li>MongoDB client version 8.0.21</li>
+   <li>MongoDB client version 4.4</li>
    <li>Ssmtp Client</li>
    <li>AWS Client</li>
 </ul>
