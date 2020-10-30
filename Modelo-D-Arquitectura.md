@@ -1,1 +1,4 @@
 ![Diagrama de despliegue](https://user-images.githubusercontent.com/47216137/97651579-78a59c00-1a2a-11eb-907c-10cd3d98962e.png)
+Como se puede observar en el modelo de despliegue anterior en este despliegue se tiene un load balancer que es e encargado de comunicarse con las diferentes instancias t2.micro encargadas de prestar el servicio web. Como se puede ver los servidores web se encuentran en un grupo de escalamiento que mantiene conexion con una inatancia t2.micro en donde se tiene delplegado el servicio de MongoDB ademas de una conexión al servicio de Elasticache para redis y Amazon SQS. Por otro lado el servidor worker de procesamimento cuenta con una conexion al servicio de SQS y MongoDB.
+
+Para este despliegue se supone que los servicios administrados por Amazon como Elasticache, SQS, S3, CloudFront y Load balancer se enceuntran en una red privada administrada por Amazon y que el responsable de su disponibilidad es el proveedor de servicios cloud.
