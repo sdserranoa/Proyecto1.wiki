@@ -87,54 +87,54 @@ En esta sección comparamos los resultados obtenidos entre los dos modelos al re
     <th>No. Peticiones correctas</th>
   </tr>
   <tr>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
+    <th>500</th>
+    <th>5875</th>
+    <th>253</th>
+    <th>57546</th>
+    <th>2.82%</th>
+    <th>2160</th>
+    <th>60.912</th>
+    <th>2099.088</th>
   </tr>
   <tr>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
+    <th>800</th>
+    <th>8625</th>
+    <th>250</th>
+    <th>61433</th>
+    <th>3.1%</th>
+    <th>2420</th>
+    <th>75.02</th>
+    <th>2344.98</th>
   </tr>
   <tr>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
+    <th>850</th>
+    <th>11073</th>
+    <th>262</th>
+    <th>62491</th>
+    <th>3.97%</th>
+    <th>4600</th>
+    <th>182.62</th>
+    <th>4417.38</th>
   </tr>
   <tr>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
+    <th>900</th>
+    <th>11693</th>
+    <th>251</th>
+    <th>62454</th>
+    <th>9.69%</th>
+    <th>5269</th>
+    <th>615.9461</th>
+    <th>4653.0539</th>
   </tr>
   <tr>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
-    <th></th>
+    <th>1000</th>
+    <th>14815</th>
+    <th>252</th>
+    <th>62599</th>
+    <th>20.63%</th>
+    <th>4300</th>
+    <th>887.09</th>
+    <th>3412.91</th>
   </tr>
   <tr>
     <th></th>
