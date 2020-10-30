@@ -1,1 +1,1 @@
-Modelo D Arquitectura
+![Diagrama de despliegue](https://user-images.githubusercontent.com/47216137/97651579-78a59c00-1a2a-11eb-907c-10cd3d98962e.png)
