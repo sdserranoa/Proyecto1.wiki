@@ -53,10 +53,10 @@
 </ul>
 <h1>Entrega 4 - Escenarios y pruebas de Stress</h1>
 <ul>
-    <li><a href="">Especificaciones</a></li>
-    <li><a href="">Arquitectura</a></li>
-    <li><a href="">Pruebas de escalabilidad de servidores Web</a></li>
-    <li><a href="">Pruebas de escalabilidad de Workers</a></li>
-    <li><a href="">Limitaciones</a></li>
-    <li><a href="">Ventajas y desventajas entre los despliegues en AWS (Entrega 3) y Heroku</a></li>
+    <li><a href="https://bit.ly/2UJscde">Especificaciones</a></li>
+    <li><a href="https://bit.ly/3lNHrhj">Arquitectura</a></li>
+    <li><a href="https://bit.ly/3lOct8D">Pruebas de escalabilidad de servidores Web</a></li>
+    <li><a href="https://bit.ly/2UIscu6">Pruebas de escalabilidad de Workers</a></li>
+    <li><a href="https://bit.ly/38XjXTl">Limitaciones</a></li>
+    <li><a href="https://bit.ly/38ZGUVK">Ventajas y desventajas entre los despliegues en AWS (Entrega 3) y Heroku</a></li>
 </ul>
