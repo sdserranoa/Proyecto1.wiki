@@ -43,4 +43,14 @@
             <li><a href="https://bit.ly/3mi28Sl">Limitaciones</a></li>
         </ul>
     </li>
+    <li>Entrega 4
+        <ul>
+            <li><a href="https://bit.ly/2UJscde">Especificaciones</a></li>
+            <li><a href="https://bit.ly/3lNHrhj">Arquitectura</a></li>
+            <li><a href="https://bit.ly/3lOct8D">Pruebas de escalabilidad de servidores Web</a></li>
+            <li><a href="https://bit.ly/2UIscu6">Pruebas de escalabilidad de Workers</a></li>
+            <li><a href="https://bit.ly/38XjXTl">Limitaciones</a></li>
+            <li><a href="https://bit.ly/38ZGUVK">Ventajas y desventajas entre los despliegues en AWS (Entrega 3) y Heroku</a></li>
+        </ul>
+    </li>
 </ol>
