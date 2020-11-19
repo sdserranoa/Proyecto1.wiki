@@ -1,1 +1,1 @@
-Arquitectura entrega 4
+<img src="https://lucid.app/publicSegments/view/8282f5cb-38da-4913-a14c-90c71a4c8603/image.png">
