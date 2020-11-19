@@ -45,7 +45,6 @@
     </li>
     <li>Entrega 4
         <ul>
-            <li><a href="https://bit.ly/2UJscde">Especificaciones</a></li>
             <li><a href="https://bit.ly/3lNHrhj">Arquitectura</a></li>
             <li><a href="https://bit.ly/3lOct8D">Pruebas de escalabilidad de servidores Web</a></li>
             <li><a href="https://bit.ly/2UIscu6">Pruebas de escalabilidad de Workers</a></li>
