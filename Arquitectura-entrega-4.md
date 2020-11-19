@@ -1,1 +1,1 @@
-<img src="https://lucid.app/publicSegments/view/8282f5cb-38da-4913-a14c-90c71a4c8603/image.png">
+<img src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%204/arquitectura.png">
