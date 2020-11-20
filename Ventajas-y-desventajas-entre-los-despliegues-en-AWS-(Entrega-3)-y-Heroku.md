@@ -16,14 +16,6 @@
     <td>Configuración directa sobre el sistema operativo en las instancias</td>
     <td></td>
   </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-  </tr>
 </table>
 </br>
 <h1>Heroku</h1>
@@ -46,10 +38,6 @@
   </tr>
   <tr>
     <td>No requiere conocimiento avanzado para la administración del PaaS, ni para la integración de la solución con los add-ons</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
+    <td>La configuración de auto escalamiento es un poco más complicada que en AWS</td>
   </tr>
 </table>
