@@ -1,5 +1,5 @@
 <h1>AWS (Entrega 3)</h1>
-<table>
+<table align="center">
   <tr>
     <td><b>Ventajas</b></td>
     <td><b>Desventajas</b></td>
@@ -27,7 +27,7 @@
 </table>
 </br>
 <h1>Heroku</h1>
-<table>
+<table align="center">
   <tr>
     <td><b>Ventajas</b></td>
     <td><b>Desventajas</b></td>
