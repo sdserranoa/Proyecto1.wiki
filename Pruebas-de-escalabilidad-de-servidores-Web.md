@@ -2,7 +2,7 @@
     <li><h3>Visitas por minuto a la página principal de la empresa</h3>
       <div>
         <h4>Tiempo de respuesta vs porcentaje de error</h4>
-        <p align="justify">Para medir la cantidad de usuarios concurrentes que la aplicación puede soportar se realizaron pruebas de estrés con la herramienta Jmeter. En este caso específico se realizaron pruebas con varios valores de hilos que representan la cantidad de usuarios concurrentes accediendo a la página principal de una empresa. Para cada uno de los valores escogidos (200, 400, 500, 600 y 900) se midió el tiempo promedio de respuesta y el porcentaje de error que se daba en la totalidad de las peticiones. El resultado de esta prueba fue el siguiente:</p>
+        <p align="justify">Para medir la cantidad de usuarios concurrentes que la aplicación puede soportar se realizaron pruebas de estrés con la herramienta Jmeter. En este caso específico se realizaron pruebas con varios valores de hilos que representan la cantidad de usuarios concurrentes accediendo a la página principal de una empresa. Para cada uno de los valores escogidos (200, 400, 500 y 900) se midió el tiempo promedio de respuesta y el porcentaje de error que se daba en la totalidad de las peticiones. El resultado de esta prueba fue el siguiente:</p>
         <div align="center">
             <img width=60% src="https://github.com/sdserranoa/Proyecto1/blob/master/Entrega%204/Test%201/Time%20response.png">
         </div>
